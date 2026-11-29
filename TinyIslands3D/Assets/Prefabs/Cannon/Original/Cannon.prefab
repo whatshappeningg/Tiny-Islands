@@ -48,9 +48,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e18100029815aa149a4566f72228b111, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _type: 2
+  _type: 3
   _options:
-  - Key: 101
+  - Key: 113
     Action: 1
   _impactPoint: {fileID: 0}
   _cannonball: {fileID: 7535097769009726137}
@@ -88,15 +88,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1148739189436289654, guid: 967bcbf72ee7daf42923404e7beffd82, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.03
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1148739189436289654, guid: 967bcbf72ee7daf42923404e7beffd82, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.49
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1148739189436289654, guid: 967bcbf72ee7daf42923404e7beffd82, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.95
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1148739189436289654, guid: 967bcbf72ee7daf42923404e7beffd82, type: 3}
       propertyPath: m_LocalRotation.w
@@ -129,6 +129,10 @@ PrefabInstance:
     - target: {fileID: 6796041482281655701, guid: 967bcbf72ee7daf42923404e7beffd82, type: 3}
       propertyPath: m_Name
       value: Cannonball
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796041482281655701, guid: 967bcbf72ee7daf42923404e7beffd82, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

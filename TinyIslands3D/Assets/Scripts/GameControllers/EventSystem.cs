@@ -9,7 +9,6 @@ public class EventSystem : MonoBehaviour
 	#region Fields
 	[SerializeField] private RaftSensors _raftSensors;
 	[SerializeField] private RaftController _raftController;
-	[SerializeField] private CannonController _cannon;
 	[SerializeField] private SharkController _shark;
 	[SerializeField] private GameModeController _gameModeController;
 	[SerializeField] private InteractionSystem _interactionSystem;
@@ -59,8 +58,8 @@ public class EventSystem : MonoBehaviour
 				break;
 
 			case InteractionType.fire:
-				if (_inventory.UseResource(ObjectType.cannonball))
-					_cannon.CanFire();
+				if (target is Component component && component.GetComponentInParent<CannonController>() is CannonController cannon)
+					cannon.CanFire();
 				break;
 		}
 	}
