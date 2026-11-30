@@ -134,6 +134,9 @@ PrefabInstance:
       insertIndex: 1
       addedObject: {fileID: 3711869642437202905}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dcafbd0a3e59e204a96338fa8d4a277a, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 1938765562955247790}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dcafbd0a3e59e204a96338fa8d4a277a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 219191304782424335}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dcafbd0a3e59e204a96338fa8d4a277a, type: 3}
@@ -171,7 +174,23 @@ MonoBehaviour:
   _widthDetector: 1
   _distanceDetector: 3
   _originHeight: 1
-  _inventory: {fileID: 0}
+--- !u!114 &1938765562955247790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9134876705932345074}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d1d87c1571b7c94cab2029aceb454e8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _characterController: {fileID: 0}
+  _waterTag: Water
+  _margin: 0.4
+  _originHeight: 0.5
+  _checkDepth: 3
 --- !u!143 &219191304782424335
 CharacterController:
   m_ObjectHideFlags: 0
