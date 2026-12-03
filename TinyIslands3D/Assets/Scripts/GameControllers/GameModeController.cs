@@ -12,16 +12,18 @@ public class GameModeController : MonoBehaviour
 	[SerializeField] private GameObject _player;
 	[SerializeField] private GameObject _raft;
 
+	[Header("Raft Options")]
+	[SerializeField] private GameObject _raftDocked;
+	[SerializeField] private GameObject _raftSailing;
 
 	private GameObject _playerCamera;
 	private GameObject _raftCamera;
 	private ThirdPersonController _playerController;
 	private CharacterController _playerCharacterController;
 	private Animator _playerAnimator;
-
 	private RaftController _raftController;
-	[SerializeField] private GameObject _raftDocked;
-	[SerializeField] private GameObject _raftSailing;
+	private RaftBridge _raftBridge;
+
 
 	private bool _isPlayerInRaft = false;
 
@@ -38,6 +40,7 @@ public class GameModeController : MonoBehaviour
 		_playerAnimator = _player.GetComponent<Animator>();
 
 		_raftController = _raft.GetComponent<RaftController>();
+		_raftBridge = _raft.GetComponent<RaftBridge>();
 	}
 
 	void Start()
@@ -77,12 +80,15 @@ public class GameModeController : MonoBehaviour
 			_player.transform.SetParent(_raft.transform);
 			_player.transform.SetLocalPositionAndRotation(new Vector3(0, 0, -1), Quaternion.identity);
 
+			_raftBridge.Retract();
+
 			_playerAnimator.SetFloat("Speed", 0f);
 			_playerAnimator.SetBool("Sitting", true);
 		}
 		else
 		{
 			_player.transform.SetParent(null);
+			_raftBridge.TryDeploy();
 			_playerAnimator.SetBool("Sitting", false);
 		}
 
